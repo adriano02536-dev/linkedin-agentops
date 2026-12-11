@@ -1,0 +1,8 @@
+﻿.env
+.venv/
+data/privado/
+.checkpoints/
+salidas/
+__pycache__/
+*.npy
+.pytest_cache/

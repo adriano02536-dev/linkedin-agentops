@@ -1,0 +1,12 @@
+﻿anthropic
+langgraph
+langgraph-checkpoint-sqlite
+langfuse
+fastembed
+numpy
+python-frontmatter
+mcp
+httpx
+pydantic
+python-dotenv
+pytest
